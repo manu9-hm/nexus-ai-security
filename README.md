@@ -80,7 +80,7 @@ Nexus AI Security is a continuous security operations and threat detection dashb
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/haricoder-cyber/nexus-ai-security.git
+git clone https://github.com/manu9-hm/nexus-ai-security.git
 cd nexus-ai-security
 ```
 
