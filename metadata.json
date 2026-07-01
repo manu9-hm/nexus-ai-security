@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Security AI",
+  "description": "Intelligent Network Log & Threat Analyzer dashboard with AI powered insights and automated mitigations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
